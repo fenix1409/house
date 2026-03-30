@@ -1,0 +1,561 @@
+<html lang="en" data-theme="dark"><head>
+<script src="tracking.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VERD Studio — Sustainable Architecture &amp; Design</title>
+<meta name="description" content="VERD Studio creates sustainable, award-winning architecture that harmonizes human living with the natural world. Luxury meets responsibility.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=85&auto=format">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<script src="https://code.iconify.design/3/3.1.0/iconify.min.js" defer></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.tailwindcss.com"></script><!-- aura-ga4-start -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-2M6V79H761"></script>
+<!-- aura-ga4-end -->
+</head>
+<body class="">
+
+<!-- Cursor Glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+<div class="container nav-inner">
+  <a href="#" class="nav-logo">VERD</a>
+  
+  <div class="nav-links">
+    <a href="#philosophy" class="nav-link">Philosophy</a>
+    <a href="#services" class="nav-link">Services</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#process" class="nav-link">Process</a>
+    <a href="#testimonials" class="nav-link">Voices</a>
+    <a href="#journal" class="nav-link">Journal</a>
+  </div>
+
+  <div class="flex items-center gap-3">
+    <a href="#contact" class="nav-cta hidden md:block"><i class="nav-cta-shimmer"></i><span>Start a Project</span></a>
+    
+    <!-- Theme Toggle Button -->
+    <button id="themeToggle" class="w-[38px] h-[38px] flex items-center justify-center rounded-full border border-[rgba(193,127,89,0.3)] text-[var(--color-copper-light)] hover:border-[var(--color-copper)] hover:bg-[rgba(193,127,89,0.08)] transition-all cursor-pointer z-10" aria-label="Toggle Theme">
+      <iconify-icon icon="solar:sun-linear" class="text-lg hidden" id="iconSun"></iconify-icon>
+      <iconify-icon icon="solar:moon-linear" class="text-lg" id="iconMoon"></iconify-icon>
+    </button>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+</nav>
+
+<!-- Mobile Overlay -->
+<div class="nav-mobile-overlay" id="navMobile">
+<a href="#philosophy" class="nav-link">Philosophy</a>
+<a href="#services" class="nav-link">Services</a>
+<a href="#projects" class="nav-link">Projects</a>
+<a href="#process" class="nav-link">Process</a>
+<a href="#testimonials" class="nav-link">Voices</a>
+<a href="#journal" class="nav-link">Journal</a>
+<a href="#contact" class="nav-cta" style="margin-top:1rem"><span>Start a Project</span></a>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+<div class="hero-bg">
+  <div class="hero-bg-image" role="img" aria-label="Modern sustainable architecture with natural materials and green surroundings"></div>
+  <div class="hero-bg-overlay"></div>
+</div>
+<div class="container hero-content">
+  <div class="hero-tag">
+    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:buildings-bold" class="iconify iconify--solar"><path fill="currentColor" fill-rule="evenodd" d="M15 2h2c1.886 0 2.828 0 3.414.586S21 4.114 21 6v15.25h1a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5h1V9c0-1.886 0-2.828.586-3.414S5.114 5 7 5h4c1.886 0 2.828 0 3.414.586S15 7.114 15 9v12.25h1.5V8.91c0-.865 0-1.659-.087-2.304c-.095-.711-.32-1.463-.938-2.08c-.618-.619-1.37-.844-2.08-.94c-.637-.085-1.418-.086-2.269-.086c.084-.387.225-.68.46-.914C12.172 2 13.114 2 15 2M5.25 8A.75.75 0 0 1 6 7.25h6a.75.75 0 0 1 0 1.5H6A.75.75 0 0 1 5.25 8m0 3a.75.75 0 0 1 .75-.75h6a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1-.75-.75m0 3a.75.75 0 0 1 .75-.75h6a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1-.75-.75M9 18.25a.75.75 0 0 1 .75.75v2.25h-1.5V19a.75.75 0 0 1 .75-.75" clip-rule="evenodd"></path></svg>
+    Award-Winning Sustainable Architecture
+  </div>
+  <h1 class="hero-title">Designing spaces<br>that breathe with <em>nature</em></h1>
+  <p class="hero-description">We create architecture that doesn't just exist in the environment — it converses with it. Every structure is a dialogue between human aspiration and ecological responsibility.</p>
+  <div class="hero-actions">
+    <a href="#projects" class="btn-hero-webgl" id="heroBtn">
+      <canvas id="heroBtnCanvas" width="220" height="51"></canvas>
+      <span class="btn-hero-webgl-text">
+        View Our Work
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:arrow-right-linear" class="iconify iconify--solar"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12h16m0 0l-6-6m6 6l-6 6"></path></svg>
+      </span>
+    </a>
+    <a href="#philosophy" class="btn btn-outline">
+      <span>Our Philosophy</span>
+    </a>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-number">240+</div>
+      <div class="hero-stat-label">Projects Completed</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-number">18</div>
+      <div class="hero-stat-label">Design Awards</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-number">96%</div>
+      <div class="hero-stat-label">Client Retention</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Philosophy -->
+<section class="philosophy section" id="philosophy">
+<div class="container">
+  <div class="philosophy-grid">
+    <div class="philosophy-image reveal-clip-left">
+      <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/fd94331e-d343-42f7-a761-6a4ff8236725_1600w.webp" alt="Sustainable building with living green wall and natural stone facade" loading="lazy" class="bg-center object-cover">
+    </div>
+    <div class="philosophy-text">
+      <div class="section-label reveal-slide-right">Our Philosophy</div>
+      <h2 class="section-title reveal-slide-right reveal-delay-1">Architecture as <em>living dialogue</em></h2>
+      <p class="philosophy-quote reveal-slide-right reveal-delay-2">"The best buildings are not monuments to ego, but <span class="">quiet conversations</span> between place, purpose, and the passage of time."</p>
+      <p class="philosophy-desc reveal-slide-right reveal-delay-3">At VERD, we believe every structure should give back more than it takes. Our biophilic approach integrates passive heating, natural ventilation, living walls, and locally-sourced materials into designs that feel timeless rather than trendy.</p>
+      <div class="philosophy-features reveal-slide-right reveal-delay-4">
+        <div class="philosophy-feature">
+          <div class="philosophy-feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:leaf-bold" class="iconify iconify--solar"><path fill="currentColor" d="M11.25 2.083a3.5 3.5 0 0 0-.713.243C6.553 4.188 4 9.395 4 13.856c0 4.24 3.183 7.724 7.25 8.109zm1.5 19.882c4.067-.385 7.25-3.868 7.25-8.108q0-.61-.063-1.234l-7.187 7.188zM18.26 7.18a13.4 13.4 0 0 0-1.34-2.04l-4.17 4.17v3.38zm-2.352-3.15a9.2 9.2 0 0 0-2.445-1.704a3.5 3.5 0 0 0-.713-.243v5.106zm3.028 4.594l-6.186 6.187v2.878l6.75-6.75l.132-.132a15 15 0 0 0-.696-2.183"></path></svg>
+          </div>
+          <div class="philosophy-feature-text">
+            <h4 class="">Net-Zero Commitment</h4>
+            <p class="">Every project targets net-zero carbon over its lifetime through passive design and renewable integration.</p>
+          </div>
+        </div>
+        <div class="philosophy-feature">
+          <div class="philosophy-feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:pallete-2-bold" class="iconify iconify--solar"><path fill="currentColor" fill-rule="evenodd" d="M10.847 21.934C5.867 21.362 2 17.133 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10c0 5.157-3.283 4.733-6.086 4.37c-1.618-.209-3.075-.397-3.652.518c-.395.626.032 1.406.555 1.929a1.673 1.673 0 0 1 0 2.366c-.523.523-1.235.836-1.97.751M11.085 7a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0M6.5 13a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3m11 0a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3m-3-4.5a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3" clip-rule="evenodd"></path></svg>
+          </div>
+          <div class="philosophy-feature-text">
+            <h4 class="">Material Honesty</h4>
+            <p class="">We celebrate raw materials — timber, stone, rammed earth — letting their natural character define the aesthetic.</p>
+          </div>
+        </div>
+        <div class="philosophy-feature">
+          <div class="philosophy-feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:compass-big-bold" class="iconify iconify--solar"><path fill="currentColor" fill-rule="evenodd" d="M3.554 21.529c1.797 1.221 4.943-.038 11.236-2.554c1.342-.537 2.013-.806 2.54-1.267q.201-.177.378-.378c.461-.527.73-1.198 1.267-2.54c2.515-6.293 3.775-9.44 2.554-11.236a4.1 4.1 0 0 0-1.083-1.083c-1.797-1.221-4.944.037-11.236 2.554c-1.342.537-2.013.806-2.54 1.267q-.201.177-.378.378c-.461.527-.73 1.198-1.267 2.54c-2.517 6.292-3.775 9.439-2.554 11.236c.29.426.657.793 1.083 1.083M8.25 12a3.75 3.75 0 1 1 7.5 0a3.75 3.75 0 0 1-7.5 0m1.5 0a2.25 2.25 0 1 1 4.5 0a2.25 2.25 0 0 1-4.5 0" clip-rule="evenodd"></path></svg>
+          </div>
+          <div class="philosophy-feature-text">
+            <h4 class="">Contextual Design</h4>
+            <p>Every site has a story. We listen to the landscape, climate, and culture before drawing a single line.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<hr class="gradient-hr">
+
+<!-- Services -->
+<section class="services section" id="services">
+<div class="container">
+  <div class="services-header reveal">
+    <div class="">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Comprehensive design <em>services</em></h2>
+    </div>
+    <p class="">From initial concept to final handover, we guide every project through a meticulous, client-centered process.</p>
+  </div>
+  <div class="services-grid stagger-scale">
+    <div class="service-card reveal-child">
+      <div class="service-card-number">01</div>
+      <div class="service-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:buildings-2-bold" class="iconify iconify--solar"><path fill="currentColor" fill-rule="evenodd" d="M21.25 8.5c0-1.404 0-2.107-.337-2.611a2 2 0 0 0-.552-.552c-.441-.295-1.034-.332-2.115-.336q.005.438.004.91V7.25h1a.75.75 0 0 1 0 1.5h-1v1.5h1a.75.75 0 0 1 0 1.5h-1v1.5h1a.75.75 0 0 1 0 1.5h-1v6.5h-1.5V6c0-1.886 0-2.828-.586-3.414S14.636 2 12.75 2h-2c-1.886 0-2.828 0-3.414.586S6.75 4.114 6.75 6v15.25h-1.5v-6.5h-1a.75.75 0 0 1 0-1.5h1v-1.5h-1a.75.75 0 0 1 0-1.5h1v-1.5h-1a.75.75 0 0 1 0-1.5h1V5.91q-.001-.47.004-.91c-1.081.005-1.674.042-2.115.337a2 2 0 0 0-.552.552C2.25 6.393 2.25 7.096 2.25 8.5v12.75h-.5a.75.75 0 0 0 0 1.5h20a.75.75 0 0 0 0-1.5h-.5zM9 11.75a.75.75 0 0 1 .75-.75h4a.75.75 0 0 1 0 1.5h-4a.75.75 0 0 1-.75-.75m0 3a.75.75 0 0 1 .75-.75h4a.75.75 0 0 1 0 1.5h-4a.75.75 0 0 1-.75-.75m2.75 3.5a.75.75 0 0 1 .75.75v2.25H11V19a.75.75 0 0 1 .75-.75M9 6.25a.75.75 0 0 1 .75-.75h4a.75.75 0 0 1 0 1.5h-4A.75.75 0 0 1 9 6.25m0 3a.75.75 0 0 1 .75-.75h4a.75.75 0 0 1 0 1.5h-4A.75.75 0 0 1 9 9.25" clip-rule="evenodd"></path></svg>
+      </div>
+      <h3>Architectural Design</h3>
+      <p>Full-service architecture from concept sketches through construction documents. Residential, commercial, and cultural projects shaped by sustainability.</p>
+    </div>
+    <div class="service-card reveal-child">
+      <div class="service-card-number">02</div>
+      <div class="service-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:sofa-2-bold" class="iconify iconify--solar"><path fill="currentColor" d="M7 13v-1a3 3 0 0 0-2.993-3c.008-.328.027-.566.07-.78A4 4 0 0 1 7.22 5.077C7.606 5 8.07 5 9 5h2.25v8zm5.75 0H17v-1a3 3 0 0 1 2.993-3a4.6 4.6 0 0 0-.07-.78a4 4 0 0 0-3.143-3.143C16.394 5 15.93 5 15 5h-2.25z"></path><path fill="currentColor" d="M18.444 18H5.556a3.6 3.6 0 0 1-.806-.092V19a.75.75 0 0 1-1.5 0v-1.849A3.55 3.55 0 0 1 2 14.444V12a2 2 0 1 1 4 0v1.2a.8.8 0 0 0 .8.8h10.4a.8.8 0 0 0 .8-.8V12a2 2 0 1 1 4 0v2.444a3.55 3.55 0 0 1-1.25 2.707V19a.75.75 0 0 1-1.5 0v-1.092a3.6 3.6 0 0 1-.806.092"></path></svg>
+      </div>
+      <h3 class="">Interior Architecture</h3>
+      <p class="">Spatial design that flows naturally. We curate materials, lighting, and furniture to create interiors that are both functional and emotionally resonant.</p>
+    </div>
+    <div class="service-card reveal-child">
+      <div class="service-card-number">03</div>
+      <div class="service-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:streets-map-point-bold" class="iconify iconify--solar"><path fill="currentColor" d="M21.89 7.172C22 8.433 22 10.006 22 12c0 4.134 0 6.455-.987 7.951L15.06 14zm-1.938 13.84L14 15.06l-6.828 6.83C8.433 22 10.006 22 12 22c4.134 0 6.456 0 7.952-.988"></path><path fill="currentColor" fill-rule="evenodd" d="M12 2c4.714 0 7.071 0 8.535 1.464c.504.504.835 1.114 1.052 1.889L5.353 21.587c-.775-.217-1.385-.548-1.889-1.052C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2M5.5 8.757c0 1.785 1.117 3.868 2.86 4.613c.406.173.874.173 1.28 0c1.743-.745 2.86-2.828 2.86-4.613C12.5 6.958 10.933 5.5 9 5.5S5.5 6.958 5.5 8.757" clip-rule="evenodd"></path><path fill="currentColor" d="M10.5 9a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0"></path></svg>
+      </div>
+      <h3 class="">Landscape Integration</h3>
+      <p class="">Architecture doesn't stop at the facade. We design landscapes that extend the living experience into gardens, courtyards, and natural terraces.</p>
+    </div>
+    <div class="service-card reveal-child">
+      <div class="service-card-number">04</div>
+      <div class="service-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:lightbulb-bolt-bold" class="iconify iconify--solar"><path fill="currentColor" fill-rule="evenodd" d="M11.5 2C7.358 2 4 5.436 4 9.674c0 2.273.966 4.315 2.499 5.72c.51.467.889.814 1.157 1.066a15 15 0 0 1 .4.39l.033.036c.237.3.288.376.318.446s.053.16.112.54c.024.15.026.406.026 1.105v.03c0 .409 0 .762.026 1.051c.027.306.087.61.248.895c.18.319.438.583.75.767c.278.165.575.226.874.254c.283.026.628.026 1.028.026h.058c.4 0 .745 0 1.028-.026c.3-.028.595-.09.875-.254a2.07 2.07 0 0 0 .749-.767c.16-.285.22-.588.248-.895c.026-.29.026-.642.025-1.051v-.03c0-.699.003-.955.026-1.105c.06-.38.082-.47.113-.54c.03-.07.081-.147.318-.446l.008-.01l.025z" clip-rule="evenodd"></path></svg>
+      </div>
+      <h3 class="">Sustainable Consulting</h3>
+      <p class="">Expert guidance on eco-friendly building practices, green certifications, and integrating renewable technologies into new or existing structures.</p>
+    </div>
+    <div class="service-card reveal-child">
+      <div class="service-card-number">05</div>
+      <div class="service-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:home-angle-bold" class="iconify iconify--solar"><path fill="currentColor" d="M12 2.25a.75.75 0 0 1 .453.153l9 7A.75.75 0 0 1 21 10.59V20.5a1.5 1.5 0 0 1-1.5 1.5H15a.75.75 0 0 1-.75-.75v-4.5a1.5 1.5 0 0 0-1.5-1.5h-1.5a1.5 1.5 0 0 0-1.5 1.5v4.5A.75.75 0 0 1 9 22H4.5A1.5 1.5 0 0 1 3 20.5V10.59a.75.75 0 0 1 .297-.587l9-7A.75.75 0 0 1 12 2.25"></path></svg>
+      </div>
+      <h3 class="">Master Planning</h3>
+      <p class="">Visionary urban and rural planning that respects ecological boundaries while creating cohesive, thriving communities and developments.</p>
+    </div>
+    <div class="service-card reveal-child">
+      <div class="service-card-number">06</div>
+      <div class="service-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24" data-icon="solar:armchair-bold" class="iconify iconify--solar"><path fill="currentColor" d="M7.75 4.5a3.25 3.25 0 0 1 6.5 0v3.75h-6.5zm8 0a4.75 4.75 0 0 0-9.5 0v4.25H4v1.5a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-1.5h-2.25zM5.5 13.25v2.333a2.417 2.417 0 0 0 2.417 2.417h8.166A2.417 2.417 0 0 0 18.5 15.583v-2.333H20v2.333A3.917 3.917 0 0 1 16.083 19.5H7.917A3.917 3.917 0 0 1 4 15.583v-2.333zM6.5 210m13 0a1 1 0 1 1-2 0a1 1 0 0 1 2 0"></path></svg>
+      </div>
+      <h3 class="">Custom Furnishings</h3>
+      <p class="">Bespoke furniture and fixture design using reclaimed and ethically sourced materials, crafted specifically for the spaces we design.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Marquee Divider -->
+<div class="marquee-section">
+<div class="marquee-track">
+  <div class="marquee-item">
+    <span>Regenerative Design</span><div class="marquee-dot"></div>
+    <span>Net-Zero Architecture</span><div class="marquee-dot"></div>
+    <span>Passive House Certified</span><div class="marquee-dot"></div>
+    <span>Biophilic Interiors</span><div class="marquee-dot"></div>
+    <span>Locally Sourced Materials</span><div class="marquee-dot"></div>
+  </div>
+  <div class="marquee-item">
+    <span>Regenerative Design</span><div class="marquee-dot"></div>
+    <span>Net-Zero Architecture</span><div class="marquee-dot"></div>
+    <span>Passive House Certified</span><div class="marquee-dot"></div>
+    <span>Biophilic Interiors</span><div class="marquee-dot"></div>
+    <span>Locally Sourced Materials</span><div class="marquee-dot"></div>
+  </div>
+</div>
+</div>
+
+<!-- Featured Projects -->
+<section class="projects section" id="projects">
+<div class="container">
+  <div class="projects-header reveal">
+    <div class="section-label">Selected Works</div>
+    <h2 class="section-title">Form shaped by <em>nature</em></h2>
+    <p class="projects-subtitle">Explore a selection of our most recent residential and cultural projects, each uniquely responsive to its environment.</p>
+  </div>
+  
+  <div class="projects-grid stagger-clip">
+    <a href="#" class="project-card">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&amp;q=80" alt="Modern woodland home" loading="lazy" class="project-card-image">
+      <div class="project-card-overlay"></div>
+      <div class="project-card-content">
+        <div class="project-card-tags">
+          <span class="project-card-tag">Residential</span>
+          <span class="project-card-tag">Net-Zero</span>
+        </div>
+        <h3>The Woodland Pavilion</h3>
+        <p>A stilted structure that touches the forest floor lightly, featuring a rammed earth core and charred timber cladding.</p>
+      </div>
+      <div class="project-card-arrow">
+        <iconify-icon icon="solar:arrow-right-up-linear"></iconify-icon>
+      </div>
+    </a>
+    
+    <a href="#" class="project-card">
+      <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&amp;q=80" alt="Minimalist interior" loading="lazy" class="project-card-image">
+      <div class="project-card-overlay"></div>
+      <div class="project-card-content">
+        <div class="project-card-tags">
+          <span class="project-card-tag">Interior</span>
+          <span class="project-card-tag">Renovation</span>
+        </div>
+        <h3>Lumina House</h3>
+        <p>Passive solar principles applied to a heritage barn restoration, maximizing light.</p>
+      </div>
+      <div class="project-card-arrow">
+        <iconify-icon icon="solar:arrow-right-up-linear"></iconify-icon>
+      </div>
+    </a>
+    
+    <a href="#" class="project-card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&amp;q=80" alt="Coastal retreat" loading="lazy" class="project-card-image">
+      <div class="project-card-overlay"></div>
+      <div class="project-card-content">
+        <div class="project-card-tags">
+          <span class="project-card-tag">Hospitality</span>
+          <span class="project-card-tag">Coastal</span>
+        </div>
+        <h3>Aura Retreat</h3>
+        <p>A boutique eco-resort that generates its own power and purifies its water on-site.</p>
+      </div>
+      <div class="project-card-arrow">
+        <iconify-icon icon="solar:arrow-right-up-linear"></iconify-icon>
+      </div>
+    </a>
+  </div>
+  
+  <div class="text-center mt-12 reveal">
+    <a href="#" class="btn btn-outline">
+      <span>View All Projects</span>
+      <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- Process -->
+<section class="process section" id="process">
+<div class="container">
+  <div class="process-header reveal">
+    <div class="section-label">Our Methodology</div>
+    <h2 class="section-title">How we <em>collaborate</em></h2>
+  </div>
+  
+  <div class="process-steps stagger-soft">
+    <div class="process-step">
+      <div class="process-step-number"><span>01</span></div>
+      <h4>Discovery &amp; Site</h4>
+      <p>We analyze the topography, climate data, and local ecology to inform the core conceptual direction.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-number"><span>02</span></div>
+      <h4>Concept Design</h4>
+      <p>Translating environmental insights and client aspirations into initial spatial volumes and material palettes.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-number"><span>03</span></div>
+      <h4>Technical Resolution</h4>
+      <p>Integrating passive systems, structural engineering, and sustainable technologies into detailed plans.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-number"><span>04</span></div>
+      <h4>Realization</h4>
+      <p>Working closely with local artisans and sustainable contractors to ensure precision in the final build.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials section" id="testimonials">
+<div class="container">
+  <div class="testimonials-header text-center reveal">
+    <div class="section-label">Client Voices</div>
+    <h2 class="section-title">Conversations &amp; <em>reflections</em></h2>
+  </div>
+  
+  <div class="testimonials-grid stagger-children">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">
+        <iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon>
+      </div>
+      <p class="testimonial-text">"VERD Studio didn't just design a house; they shaped a sanctuary that feels entirely rooted in the landscape. Our energy bills are practically non-existent, yet the space feels luxurious and warm."</p>
+      <div class="testimonial-author">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&amp;q=80" alt="Sarah Jenkins" class="testimonial-avatar">
+        <div class="testimonial-author-info">
+          <h5>Sarah Jenkins</h5>
+          <p>Client, The Woodland Pavilion</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="testimonial-card">
+      <div class="testimonial-stars">
+        <iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon>
+      </div>
+      <p class="testimonial-text">"Their commitment to material honesty and zero-carbon practices aligned perfectly with our commercial vision. The result is a striking headquarters that represents our brand's future."</p>
+      <div class="testimonial-author">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&amp;q=80" alt="Marcus Chen" class="testimonial-avatar">
+        <div class="testimonial-author-info">
+          <h5>Marcus Chen</h5>
+          <p>CEO, Vertex Innovations</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="testimonial-card">
+      <div class="testimonial-stars">
+        <iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon>
+      </div>
+      <p class="testimonial-text">"Working with VERD is a truly collaborative experience. They listen deeply, not just to us, but to the land itself. The house they built for us breathes with the seasons."</p>
+      <div class="testimonial-author">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&amp;q=80" alt="Elena Rostova" class="testimonial-avatar">
+        <div class="testimonial-author-info">
+          <h5>Elena Rostova</h5>
+          <p>Client, Lumina House</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Awards Strip -->
+<div class="awards">
+<div class="container awards-grid stagger-pop">
+  <div class="award-item">
+    <iconify-icon icon="solar:cup-first-bold-duotone" class="award-icon"></iconify-icon>
+    <span>AIA Sustainable<br>Design Award 2023</span>
+  </div>
+  <div class="award-item">
+    <iconify-icon icon="solar:leaf-bold-duotone" class="award-icon"></iconify-icon>
+    <span>LEED Platinum<br>Firm of the Year</span>
+  </div>
+  <div class="award-item">
+    <iconify-icon icon="solar:medal-star-circle-bold-duotone" class="award-icon"></iconify-icon>
+    <span>Dezeen Awards<br>Architecture 2022</span>
+  </div>
+  <div class="award-item">
+    <iconify-icon icon="solar:global-bold-duotone" class="award-icon"></iconify-icon>
+    <span>Global Eco-Design<br>Excellence</span>
+  </div>
+  <div class="award-item">
+    <iconify-icon icon="solar:buildings-3-bold-duotone" class="award-icon"></iconify-icon>
+    <span>ArchDaily Building<br>of the Year 2021</span>
+  </div>
+</div>
+</div>
+
+<!-- Journal -->
+<section class="blog section" id="journal">
+<div class="container">
+  <div class="blog-header reveal">
+    <div>
+      <div class="section-label">Studio Journal</div>
+      <h2 class="section-title">Thoughts on <em>design</em></h2>
+    </div>
+    <a href="#" class="btn btn-outline hidden md:inline-flex">
+      <span>Read Journal</span>
+    </a>
+  </div>
+  
+  <div class="blog-grid stagger-scale">
+    <article class="blog-card">
+      <div class="blog-card-image-wrap">
+        <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=600&amp;q=80" alt="Timber architecture detail" class="blog-card-image" loading="lazy">
+      </div>
+      <div class="blog-card-content">
+        <div class="blog-card-meta">
+          <span class="blog-card-tag">Materiality</span>
+          <span class="blog-card-date">Oct 12, 2023</span>
+        </div>
+        <h3>The Resurgence of Charred Timber Facades</h3>
+        <p>Exploring the ancient Japanese technique of Shou Sugi Ban and why its preservation qualities make it the ultimate sustainable cladding material for modern structures.</p>
+        <a href="#" class="blog-card-link">Read Article <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a>
+      </div>
+    </article>
+    
+    <article class="blog-card">
+      <div class="blog-card-image-wrap">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&amp;q=80" alt="Office building interior" class="blog-card-image" loading="lazy">
+      </div>
+      <div class="blog-card-content">
+        <div class="blog-card-meta">
+          <span class="blog-card-tag">Insights</span>
+          <span class="blog-card-date">Sep 28, 2023</span>
+        </div>
+        <h3>Designing for Passive Cooling</h3>
+        <p>As global temperatures rise, architecture must adapt. How we utilize cross-ventilation, thermal mass, and solar shading to eliminate the need for mechanical AC.</p>
+        <a href="#" class="blog-card-link">Read Article <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a>
+      </div>
+    </article>
+    
+    <article class="blog-card">
+      <div class="blog-card-image-wrap">
+        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" alt="Abstract architectural shapes" class="blog-card-image" loading="lazy">
+      </div>
+      <div class="blog-card-content">
+        <div class="blog-card-meta">
+          <span class="blog-card-tag">Studio</span>
+          <span class="blog-card-date">Sep 04, 2023</span>
+        </div>
+        <h3>VERD Wins Dezeen Architecture Award</h3>
+        <p>We are honored to share that The Woodland Pavilion has been recognized globally for its harmonious integration of net-zero systems and luxurious spatial design.</p>
+        <a href="#" class="blog-card-link">Read Article <iconify-icon icon="solar:arrow-right-linear"></iconify-icon></a>
+      </div>
+    </article>
+  </div>
+  
+  <div class="text-center mt-10 md:hidden reveal">
+    <a href="#" class="btn btn-outline">
+      <span>Read Journal</span>
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+<div class="cta-bg">
+  <div class="cta-bg-image"></div>
+</div>
+<div class="container cta-content reveal-zoom">
+  <div class="section-label" style="margin-bottom:2rem;justify-content:center;">Ready to Begin?</div>
+  <h2 class="cta-title">Let's build a legacy that <em>honors the earth.</em></h2>
+  <p class="cta-text">Whether you're envisioning a private retreat or a sustainable commercial headquarters, our team is ready to translate your vision into a regenerative reality.</p>
+  <div class="cta-actions">
+    <a href="mailto:hello@verdstudio.com" class="btn-glow">
+      <span>Start a Conversation</span>
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+  <div class="footer-grid reveal-soft">
+    <div class="footer-brand">
+      <div class="footer-logo">VERD Studio</div>
+      <p>Creating sustainable, award-winning architecture that harmonizes human living with the natural world. Luxury meets responsibility.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><iconify-icon icon="fa6-brands:instagram"></iconify-icon></a>
+        <a href="#" aria-label="LinkedIn"><iconify-icon icon="fa6-brands:linkedin-in"></iconify-icon></a>
+        <a href="#" aria-label="Pinterest"><iconify-icon icon="fa6-brands:pinterest-p"></iconify-icon></a>
+        <a href="#" aria-label="Twitter"><iconify-icon icon="fa6-brands:x-twitter"></iconify-icon></a>
+      </div>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#philosophy">Our Philosophy</a></li>
+        <li><a href="#services">Design Services</a></li>
+        <li><a href="#projects">Selected Works</a></li>
+        <li><a href="#process">Methodology</a></li>
+        <li><a href="#journal">Studio Journal</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:hello@verdstudio.com">hello@verdstudio.com</a></li>
+        <li><a href="tel:+15550192837">+1 (555) 019-2837</a></li>
+        <li><a href="#">1200 Eco Boulevard,<br>Portland, OR 97204</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Newsletter</h4>
+      <p style="font-size:0.85rem;color:var(--color-text-muted);margin-bottom:1rem;line-height:1.6;">Subscribe for insights on sustainable architecture and studio updates.</p>
+      <form style="display:flex;gap:0.5rem;" onsubmit="event.preventDefault()">
+        <input type="email" placeholder="Email Address" style="width:100%;background:rgba(193,127,89,0.06);border:1px solid rgba(193,127,89,0.2);border-radius:6px;padding:0.6rem 1rem;color:var(--color-cream);font-size:0.8rem;outline:none;" required="">
+        <button type="submit" style="background:var(--color-copper);color:#fff;border-radius:6px;padding:0 1rem;display:flex;align-items:center;justify-content:center;transition:background 0.3s;"><iconify-icon icon="solar:arrow-right-linear"></iconify-icon></button>
+      </form>
+    </div>
+  </div>
+  
+  <div class="footer-bottom reveal-soft" style="transition-delay: 0.2s">
+    <p>© 2023 VERD Studio Architecture. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</div>
+</footer>
+
+<script src="script.js" defer></script>
+
+</body></html>
